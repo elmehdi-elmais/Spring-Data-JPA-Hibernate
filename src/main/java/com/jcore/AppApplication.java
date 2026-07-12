@@ -24,9 +24,9 @@ public class AppApplication implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        productRepository.save(new Product(null, "Computer", 4300D, 10));
-        productRepository.save(new Product(null, "Printer", 3000D, 5));
-        productRepository.save(new Product(null, "Smart phone", 2000D, 34));
+        productRepository.save(new Product(null, "Computer", 4300D, 10, true));
+        productRepository.save(new Product(null, "Printer", 3000D, 5, false));
+        productRepository.save(new Product(null, "Smart phone", 2000D, 34, false));
 
         List<Product> products = productRepository.findAll();
         products.forEach(System.out::println);
